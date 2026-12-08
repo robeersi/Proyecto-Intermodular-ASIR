@@ -12,6 +12,8 @@ Actualmente, los usuarios pueden consultar información sobre las líneas, los h
 
 Esta información es importante para los ciudadanos, ya que les permite planificar sus desplazamientos diarios, tanto por motivos laborales como educativos o de ocio.
 
+El acceso a la información del transporte urbano desde dispositivos móviles resulta especialmente importante para los usuarios que necesitan consultar los horarios y recorridos durante sus desplazamientos.
+
 ## 1.3. Problemática o necesidad
 
 La página web actual del servicio de transporte urbano de Talavera de la Reina presenta una serie de deficiencias que dificultan la consulta de información por parte de los usuarios.
