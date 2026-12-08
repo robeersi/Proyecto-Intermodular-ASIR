@@ -10,7 +10,7 @@ Talavera de la Reina dispone de un servicio de transporte público urbano median
 
 Actualmente, los usuarios pueden consultar información sobre las líneas, los horarios y los recorridos a través de la página web del servicio de transporte urbano.
 
-Esta información es importante para los ciudadanos, ya que les permite planificar sus desplazamientos diarios.
+Esta información es importante para los ciudadanos, ya que les permite planificar sus desplazamientos diarios, tanto por motivos laborales como educativos o de ocio.
 
 ## 1.3. Problemática o necesidad
 
